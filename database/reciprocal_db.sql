@@ -1,0 +1,6 @@
+CREATE TABLE calculations (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    input_number DECIMAL(15,6) NOT NULL,
+    reciprocal DECIMAL(20,10) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
